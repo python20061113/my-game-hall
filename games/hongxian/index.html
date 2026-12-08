@@ -1,103 +1,207 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#100a08">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>洪宪抉择</title>
-  <link rel="stylesheet" href="styles.css?v=20261015-natural-voice">
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <main id="shell">
-    <div id="portrait-warning" role="status">
-      <div class="rotate-icon">↻</div>
-      <strong>请横屏游玩</strong>
-      <span>旋转设备以进入 16:9 剧情画面</span>
+  <div id="viewport">
+    <!-- 竖屏提示 -->
+    <div id="portrait-guard" role="alert" aria-live="polite">
+      <div class="portrait-box">
+        <div class="portrait-icon">⟳</div>
+        <p class="portrait-title">请横屏游玩，旋转设备以进入16:9剧情画面</p>
+        <p class="portrait-sub">《洪宪抉择》为横版视觉小说网页游戏，需在横屏模式下完整展示人物、对白与历史文件。</p>
+      </div>
     </div>
 
-    <section id="game" aria-label="洪宪抉择互动剧情游戏">
-      <img id="background" alt="" draggable="false">
-      <div id="wash"></div>
-      <div id="grain"></div>
+    <!-- 16:9 固定比例核心舞台 (1600x900 逻辑坐标系) -->
+    <main id="stage" aria-label="洪宪抉择互动剧情游戏">
+      <!-- 背景层 -->
+      <div id="bg-layer" class="layer">
+        <img id="bg-img" alt="场景背景" />
+        <div id="bg-tint"></div>
+        <div id="bg-vignette"></div>
+      </div>
 
-      <header id="hud">
-        <div id="scene-meta"><span id="date"></span><span id="tag"></span></div>
+      <!-- 剪影 / 旗帜 / 场景道具层 -->
+      <div id="scene-deco-layer" class="layer">
+        <img id="crowd-img" class="pixel-img deco-item hidden" alt="人群剪影" />
+        <img id="flag-img" class="pixel-img deco-item hidden" alt="旗帜" />
+        <img id="prop-img" class="pixel-img deco-item hidden" alt="历史道具" />
+      </div>
+
+      <!-- 人物立绘层 (严格位于左右安全区，不遮挡中央对白与选项) -->
+      <div id="characters-layer" class="layer">
+        <!-- 左侧人物 -->
+        <div id="char-left" class="char-slot hidden">
+          <img id="char-left-img" class="pixel-img char-portrait" alt="" />
+          <div id="nameplate-left" class="nameplate hidden">
+            <span class="nameplate-name"></span>
+            <span class="nameplate-tag hidden"></span>
+          </div>
+        </div>
+
+        <!-- 右侧人物 -->
+        <div id="char-right" class="char-slot hidden">
+          <img id="char-right-img" class="pixel-img char-portrait" alt="" />
+          <div id="nameplate-right" class="nameplate hidden">
+            <span class="nameplate-name"></span>
+            <span class="nameplate-tag hidden"></span>
+          </div>
+        </div>
+
+        <!-- 画外音半透明人物 -->
+        <div id="char-voice" class="char-slot voice-slot hidden">
+          <img id="char-voice-img" class="pixel-img char-portrait" alt="" />
+          <div id="nameplate-voice" class="nameplate voice-nameplate hidden">
+            <span class="nameplate-name"></span>
+            <span class="nameplate-tag">画外音</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 顶部 HUD (独立安全区 y: 0..84) -->
+      <header id="hud" class="hidden">
+        <div id="scene-meta">
+          <span id="meta-date"></span>
+          <span id="meta-tag" class="hidden"></span>
+        </div>
         <div id="controls">
-          <button id="music-btn" type="button" aria-label="开关背景音乐" aria-pressed="true">音乐·开</button>
-          <button id="voice-btn" type="button" aria-label="开关人物语音" aria-pressed="true">语音·开</button>
-          <button id="font-btn" type="button" aria-label="切换文字大小">字</button>
-          <button id="fullscreen-btn" type="button" aria-label="全屏">全屏</button>
+          <button id="sound-btn" class="hud-btn" type="button" title="切换音效">音效：开</button>
+          <button id="font-btn" class="hud-btn" type="button" title="切换文字大小">字号：标准</button>
+          <button id="restart-btn" class="hud-btn" type="button" title="返回标题">标题</button>
+          <button id="fullscreen-btn" class="hud-btn" type="button" title="全屏">全屏</button>
         </div>
       </header>
 
-      <div id="characters" aria-live="polite"></div>
-      <div id="prop-layer"></div>
-
-      <section id="title-card" class="panel-state" hidden>
-        <div class="seal">洪宪元年 · 历史抉择</div>
-        <h1>洪宪抉择</h1>
-        <p>你可以让帝制走得更远，<br>但能让它真正成功吗？</p>
-        <div class="title-actions">
-          <button id="new-game" class="gold-button">进入 1915 年</button>
-          <button id="continue-game" class="ghost-button" hidden>继续上次进度</button>
-        </div>
-        <small class="voice-note">角色语音为 AI 合成的戏剧化演绎，并非历史人物真实录音</small>
+      <!-- 经典人物对话框 (独立于说话者旁，绝不占满底部，不含人物姓名) -->
+      <section id="dialogue-box" class="hidden" aria-live="polite">
+        <div id="dialogue-pointer"></div>
+        <p id="dialogue-text"></p>
       </section>
 
-      <section id="year-card" class="panel-state" hidden><span id="year-text"></span></section>
-
-      <section id="dialogue-state" class="panel-state" hidden>
-        <div id="dialogue-box"><p id="dialogue-text"></p><span class="advance-mark">◆</span></div>
+      <!-- 历史旁白与画外音字幕区 (无封闭文本框，底部安全字幕区) -->
+      <section id="narration-zone" class="hidden" aria-live="polite">
+        <div id="narration-backdrop"></div>
+        <p id="narration-text"></p>
       </section>
 
-      <section id="narration-state" class="panel-state" hidden>
-        <p id="narration-text"></p><span class="advance-mark">◆</span>
-      </section>
-
-      <section id="document-state" class="panel-state" hidden>
+      <!-- 文件展示层 (电报、报纸、公文、合同居中展示，隐藏对白与选项) -->
+      <section id="document-overlay" class="hidden" aria-live="polite">
         <div id="document-card">
-          <img id="document-image" alt="">
-          <div id="document-copy"><div id="document-kicker"></div><h2 id="document-title"></h2><p id="document-text"></p></div>
-        </div>
-        <button id="document-continue" class="gold-button">继续</button>
-      </section>
-
-      <section id="choice-state" class="panel-state" hidden>
-        <div class="choice-heading"><span>抉择</span><h2 id="choice-question"></h2></div>
-        <div id="choice-buttons"></div>
-      </section>
-
-      <section id="ending-state" class="panel-state" hidden>
-        <p id="ending-kicker">架空结局</p>
-        <h2 id="ending-title"></h2>
-        <p id="ending-text"></p>
-        <div class="ending-actions">
-          <button id="history-btn" class="gold-button">查看历史总结</button>
-          <button id="restart-btn" class="ghost-button">重新开始</button>
-          <button id="title-btn" class="ghost-button">返回标题</button>
+          <img id="document-bg" class="pixel-img" alt="历史文件" />
+          <div id="document-content">
+            <div id="doc-kicker"></div>
+            <h2 id="doc-title"></h2>
+            <p id="doc-body"></p>
+            <div id="doc-footer"></div>
+          </div>
         </div>
       </section>
 
-      <section id="summary-state" class="panel-state" hidden>
-        <h2>历史总结：帝制不可重来</h2>
-        <div id="summary-copy"></div>
-        <button id="curtain-btn" class="gold-button">进入谢幕</button>
-      </section>
-
-      <section id="curtain-state" class="panel-state" hidden>
-        <div id="cast"></div>
-        <div class="curtain-message"><h2>谢幕</h2><p>历史无法重来，但每一次选择，<br>都能帮助我们理解历史为何如此发生。</p>
-          <div><button id="again-btn" class="gold-button">再次游玩</button><button id="end-btn" class="ghost-button">结束游戏</button></div>
+      <!-- 独立选择画面 (问题在中央偏上，大尺寸按钮在中央安全区) -->
+      <section id="choice-overlay" class="hidden" aria-live="polite">
+        <div id="choice-header">
+          <div class="choice-badge-row">
+            <span class="choice-line"></span>
+            <span class="choice-badge">抉择</span>
+            <span class="choice-line"></span>
+          </div>
+          <h2 id="choice-question"></h2>
         </div>
-        <img class="curtain left" src="assets/06_props/05_red_curtain_left.png" alt="">
-        <img class="curtain right" src="assets/06_props/06_red_curtain_right.png" alt="">
+        <div id="choice-grid"></div>
       </section>
 
-      <button id="advance" type="button" aria-label="继续剧情"></button>
-      <div id="progress" aria-hidden="true"><i></i></div>
-    </section>
-  </main>
-  <script src="audio/voice-manifest.js?v=20261015-natural-voice"></script>
-  <script src="game.js?v=20261015-natural-voice"></script>
+      <!-- 独立继续按钮 (位于右下角安全区，不遮挡旁白或对白) -->
+      <button id="advance-btn" class="hidden" type="button">
+        <span id="advance-label">继续剧情</span>
+        <span class="advance-arrow">▶</span>
+      </button>
+
+      <!-- 开场年份蒙太奇层 -->
+      <section id="prologue-year-layer" class="hidden">
+        <div id="prologue-year-text"></div>
+      </section>
+
+      <!-- 标题画面 -->
+      <section id="title-screen" class="hidden">
+        <div class="title-inner">
+          <p class="title-era">1915 — 1916</p>
+          <h1 class="title-main">洪宪抉择</h1>
+          <p class="title-sub">你可以让帝制走得更远，但能让它真正成功吗？</p>
+          <div class="title-actions">
+            <button id="start-btn" class="primary-btn" type="button">进入1915年</button>
+            <button id="continue-btn" class="secondary-btn hidden" type="button">继续上次进度</button>
+            <button id="title-endings-btn" class="secondary-btn" type="button">四大结局总览</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 结局画面 -->
+      <section id="ending-overlay" class="hidden">
+        <div class="ending-card">
+          <p class="ending-kicker">架空结局</p>
+          <h2 id="ending-title"></h2>
+          <p id="ending-text"></p>
+          <div class="ending-actions">
+            <button id="to-endings-gallery-btn" class="primary-btn" type="button">查看四种结局总览</button>
+            <button id="ending-curtain-btn" class="secondary-btn" type="button">直接谢幕</button>
+            <button id="ending-restart-btn" class="secondary-btn" type="button">重新开始</button>
+            <button id="ending-title-btn" class="secondary-btn" type="button">返回标题</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 四大结局总览页面（课堂展示用） -->
+      <section id="endings-gallery-screen" class="hidden">
+        <div class="gallery-container">
+          <div class="gallery-header">
+            <h2 class="gallery-title">四种出路为何全部走不通</h2>
+            <p class="gallery-sub">无论是武力称帝、立宪包装、外债续命，还是取消帝制退回旧式共和，均在现实困局中走向破产。</p>
+          </div>
+          <div id="endings-gallery-grid"></div>
+          <div class="gallery-footer">
+            <button id="gallery-to-curtain-btn" class="primary-btn" type="button">进入谢幕</button>
+            <button id="gallery-back-btn" class="secondary-btn" type="button">返回上一页</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 历史总结页面 -->
+      <section id="summary-screen" class="hidden">
+        <div class="summary-container">
+          <h2 class="summary-title">历史总结：帝制不可重来</h2>
+          <div id="summary-body"></div>
+          <div id="summary-footer" class="hidden">
+            <button id="to-curtain-btn" class="primary-btn" type="button">进入谢幕</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 谢幕画面 -->
+      <section id="curtain-screen" class="hidden">
+        <div id="curtain-cast"></div>
+        <div id="curtain-center" class="hidden">
+          <h2 class="curtain-title">谢幕</h2>
+          <p class="curtain-quote">历史无法重来，但每一次选择，都能帮助我们理解历史为何如此发生。</p>
+          <div class="curtain-actions">
+            <button id="play-again-btn" class="primary-btn" type="button">再次游玩</button>
+            <button id="end-game-btn" class="secondary-btn" type="button">结束游戏</button>
+          </div>
+        </div>
+        <img id="curtain-left" class="pixel-img curtain-panel" src="./06_props/05_red_curtain_left.png" alt="左幕布" />
+        <img id="curtain-right" class="pixel-img curtain-panel" src="./06_props/06_red_curtain_right.png" alt="右幕布" />
+      </section>
+
+      <!-- 黑幕转场层 -->
+      <div id="fade-curtain" class="hidden"></div>
+    </main>
+  </div>
+
+  <script src="./script_data.js"></script>
+  <script src="./engine.js"></script>
 </body>
 </html>
