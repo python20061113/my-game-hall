@@ -128,11 +128,14 @@ function stopVoice() {
 function playStepVoice() {
   stopVoice();
   if (!state.voiceEnabled) return;
+  if (NODES[state.nodeId]?.steps[state.stepIndex]?.type === "choice") return;
   const entry = window.HONGXIAN_VOICES_V2?.[`${state.nodeId}_${state.stepIndex}`];
   if (!entry) return;
   pendingVoice = entry;
   if (!voiceUnlocked) return;
   const audio = new Audio(entry.file);
+  audio.playbackRate = 1.2;
+  audio.preservesPitch = true;
   currentVoice = audio;
   audio.onended = () => {
     if (currentVoice === audio) currentVoice = null;
@@ -712,7 +715,7 @@ el.voiceBtn.addEventListener("click", () => {
   state.voiceEnabled = !state.voiceEnabled;
   el.voiceBtn.textContent = state.voiceEnabled ? "语音：开" : "语音：关";
   el.voiceBtn.setAttribute("aria-pressed", String(state.voiceEnabled));
-  if (state.voiceEnabled && ["story", "prologue", "choice", "ending"].includes(state.mode)) playStepVoice();
+  if (state.voiceEnabled && ["story", "prologue", "ending"].includes(state.mode)) playStepVoice();
   else stopVoice();
 });
 
