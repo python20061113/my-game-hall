@@ -1,0 +1,794 @@
+{
+  "prologue_0": {
+    "key": "prologue_0",
+    "speaker": "narrator",
+    "text": "1911年秋，武昌城头枪响。延续两千余年的帝制王朝，在各省起义与南北议和中轰然倒塌。",
+    "file": "audio/voice-v2/prologue_0.mp3"
+  },
+  "prologue_1": {
+    "key": "prologue_1",
+    "speaker": "narrator",
+    "text": "1912年，南京临时政府仅维持了三个月。由于革命派手中无饷无兵，政权很快落入握有北洋六镇兵权的袁世凯手中。",
+    "file": "audio/voice-v2/prologue_1.mp3"
+  },
+  "prologue_2": {
+    "key": "prologue_2",
+    "speaker": "narrator",
+    "text": "1913年，国会内政党争席位、闹内阁，国会外各省督军拥兵自重、截留税款。“二次革命”被北洋军轻易击溃，议会政治在枪杆前不堪一击。",
+    "file": "audio/voice-v2/prologue_2.mp3"
+  },
+  "prologue_3": {
+    "key": "prologue_3",
+    "speaker": "narrator",
+    "text": "1914年，袁世凯干脆解散国会，废止《中华民国临时约法》，复行祭天尊孔——照搬西方的资产阶级共和国方案，在旧军阀与旧官僚手中已成一纸空文。",
+    "file": "audio/voice-v2/prologue_3.mp3"
+  },
+  "prologue_4": {
+    "key": "prologue_4",
+    "speaker": "narrator",
+    "text": "1915年，日本趁欧战逼签“二十一条”，中央国库见底，各省将领都在暗自观望北京还能撑多久。",
+    "file": "audio/voice-v2/prologue_4.mp3"
+  },
+  "prologue_5": {
+    "key": "prologue_5",
+    "speaker": "narrator",
+    "text": "既然半吊子的“共和”既筹不到钱、也压不住各省骄兵，袁世凯决意迈出最后一步：废除民国，登基称帝！",
+    "file": "audio/voice-v2/prologue_5.mp3"
+  },
+  "ch1_jurentang_0": {
+    "key": "ch1_jurentang_0",
+    "speaker": "narrator",
+    "text": "八月的居仁堂闷热难当。案头一侧是被束之高阁的旧《约法》，另一侧是各省拖欠中央解款的急电。",
+    "file": "audio/voice-v2/ch1_jurentang_0.mp3"
+  },
+  "ch1_jurentang_1": {
+    "key": "ch1_jurentang_1",
+    "speaker": "yuan_normal",
+    "text": "江苏的协饷拖了三个月，江西、广东各自扩兵，倒反过来伸手向北京要钱！民国这四年，国会吵了两年，约法换了两本，政令连京畿都快出不去了！",
+    "file": "audio/voice-v2/ch1_jurentang_1.mp3"
+  },
+  "ch1_jurentang_2": {
+    "key": "ch1_jurentang_2",
+    "speaker": "xu_shichang",
+    "text": "辛亥以后，各省督军手握实兵，名义上挂着五色旗尊中央，实则把一省赋税都当成了自家军费。",
+    "file": "audio/voice-v2/ch1_jurentang_2.mp3"
+  },
+  "ch1_jurentang_3": {
+    "key": "ch1_jurentang_3",
+    "speaker": "yuan_normal",
+    "text": "病根就在‘大总统’这三个字上！总统五年一换，手底下握兵的人人都在算计下一任轮到谁。只要国体不定死，人心就永远定不下来！",
+    "file": "audio/voice-v2/ch1_jurentang_3.mp3"
+  },
+  "ch1_jurentang_4": {
+    "key": "ch1_jurentang_4",
+    "speaker": "yuan_normal",
+    "text": "我意已决——改行君主立宪，把这个位子彻底定在皇权上，绝了各路人马的觊觎之心！",
+    "file": "audio/voice-v2/ch1_jurentang_4.mp3"
+  },
+  "ch1_jurentang_5": {
+    "key": "ch1_jurentang_5",
+    "speaker": "duan_qirui",
+    "text": "大总统三思！北洋弟兄跟您出生入死，是因为民国总统之下，人人将来都有封疆拜相、甚至更进一步的指望。",
+    "file": "audio/voice-v2/ch1_jurentang_5.mp3"
+  },
+  "ch1_jurentang_6": {
+    "key": "ch1_jurentang_6",
+    "speaker": "duan_qirui",
+    "text": "您若改成袁氏一家一姓的皇位，往后前线将领提着脑袋去替太子守家业——底下几个师长，心里能痛快吗？",
+    "file": "audio/voice-v2/ch1_jurentang_6.mp3"
+  },
+  "ch1_jurentang_7": {
+    "key": "ch1_jurentang_7",
+    "speaker": "xu_shichang",
+    "text": "芝泉说的是实情。更难的是钱与外人：国库现银只够支应两月，关税盐税全攥在洋人银行团手里；东洋人正盯着北京的破绽。",
+    "file": "audio/voice-v2/ch1_jurentang_7.mp3"
+  },
+  "ch1_jurentang_8": {
+    "key": "ch1_jurentang_8",
+    "speaker": "xu_shichang",
+    "text": "南方革命党与立宪派原本水火不容；您若称帝，倒正好给了他们联手起兵的旗号。",
+    "file": "audio/voice-v2/ch1_jurentang_8.mp3"
+  },
+  "ch1_jurentang_9": {
+    "key": "ch1_jurentang_9",
+    "speaker": "yang_du",
+    "text": "正因兵骄财匮，才更要快刀斩乱麻！学生已联络发起‘筹安会’，请各省军民代表投票推戴。",
+    "file": "audio/voice-v2/ch1_jurentang_9.mp3"
+  },
+  "ch1_jurentang_10": {
+    "key": "ch1_jurentang_10",
+    "speaker": "yang_du",
+    "text": "只要办成‘天下公意、万民劝进’，列强只看谁能稳住条约，督军们见大势已定，谁敢冒天下之大不韪先动手？",
+    "file": "audio/voice-v2/ch1_jurentang_10.mp3"
+  },
+  "ch1_jurentang_11": {
+    "key": "ch1_jurentang_11",
+    "speaker": "yuan_normal",
+    "text": "没钱、兵骄、洋人卡脖子——没有一件事是顺手的。可继续守着这具空壳民国，北京迟早也要散架！",
+    "file": "audio/voice-v2/ch1_jurentang_11.mp3"
+  },
+  "ch1_jurentang_12": {
+    "key": "ch1_jurentang_12",
+    "speaker": "yuan_normal",
+    "text": "就按杨度说的办！让各省立刻推举代表投票，我要在年底前把这盘棋落子定局！",
+    "file": "audio/voice-v2/ch1_jurentang_12.mp3"
+  },
+  "ch2_vote_0": {
+    "key": "ch2_vote_0",
+    "speaker": "yuan_keding",
+    "text": "父亲，各省国民代表国体投票已经汇总完毕——共一千九百九十三票，全票赞成君主立宪，无一票反对！",
+    "file": "audio/voice-v2/ch2_vote_0.mp3"
+  },
+  "ch2_vote_1": {
+    "key": "ch2_vote_1",
+    "speaker": "yuan_normal",
+    "text": "一张反对票都没有？克定，你们把戏做得太满了。各省督军在劝进电报上签了名，不代表他们肯把兵权和税款交回北京。",
+    "file": "audio/voice-v2/ch2_vote_1.mp3"
+  },
+  "ch2_vote_2": {
+    "key": "ch2_vote_2",
+    "speaker": "yuan_keding",
+    "text": "至少天下明面上没人敢说半个不字！只要父亲登基正位，名分一立，他们不服也得服。",
+    "file": "audio/voice-v2/ch2_vote_2.mp3"
+  },
+  "ch2_vote_3": {
+    "key": "ch2_vote_3",
+    "speaker": "narrator",
+    "text": "梁启超发表《异哉所谓国体问题者》。文章直斥筹安会制造假民意：“民国四年之乱，非共和之罪，乃执政者毁弃约法、纵兵干政之罪！今欲以伪造之投票行一家之帝制，天下必大乱！”与此同时，上海与天津商界传出拒购新公债的风声。。1915年秋 · 天津租界发刊",
+    "file": "audio/voice-v2/ch2_vote_3.mp3"
+  },
+  "ch2_vote_4": {
+    "key": "ch2_vote_4",
+    "speaker": "liang_qichao",
+    "text": "若投票只能出现官府指定的一种答案，所谓民意，不过是刺刀穿上了百姓的衣裳！",
+    "file": "audio/voice-v2/ch2_vote_4.mp3"
+  },
+  "ch2_vote_5": {
+    "key": "ch2_vote_5",
+    "speaker": "xu_shichang",
+    "text": "文章一出，江南与津沪各大商会纷纷观望，原定本月底认购的八百万内国公债，至今无人交银。",
+    "file": "audio/voice-v2/ch2_vote_5.mp3"
+  },
+  "ch2_vote_6": {
+    "key": "ch2_vote_6",
+    "speaker": "yuan_keding",
+    "text": "一帮拿笔杆子的文人和见风使舵的商人！立刻派军警封了报馆，再按商号字号强行摊派公债！",
+    "file": "audio/voice-v2/ch2_vote_6.mp3"
+  },
+  "ch2_vote_7": {
+    "key": "ch2_vote_7",
+    "speaker": "yang_du",
+    "text": "不可全靠蛮干。不如由筹安会出面公开论战，同时许诺登基后立即开新议会、定君主宪法，先安住商界与立宪派的心。",
+    "file": "audio/voice-v2/ch2_vote_7.mp3"
+  },
+  "ch2_vote_8": {
+    "key": "ch2_vote_8",
+    "speaker": "yuan_normal",
+    "text": "还没正式登基，笔杆子和钱袋子就先卡了上来……这一关若压不住，各省督军立刻就会看清北京的虚实。",
+    "file": "audio/voice-v2/ch2_vote_8.mp3"
+  },
+  "ch2_vote_9": {
+    "key": "ch2_vote_9",
+    "speaker": "narrator",
+    "text": "报界公开讨袁、商界拒购公债，第一步如何处置？",
+    "file": "audio/voice-v2/ch2_vote_9.mp3"
+  },
+  "ch2_choice_a_0": {
+    "key": "ch2_choice_a_0",
+    "speaker": "narrator",
+    "text": "京城十几家报馆一夜被封。然而梁启超的文章通过外国租界与电报传遍各省，津沪富商纷纷将现银转入英法汇丰银行避险。",
+    "file": "audio/voice-v2/ch2_choice_a_0.mp3"
+  },
+  "ch2_choice_a_1": {
+    "key": "ch2_choice_a_1",
+    "speaker": "xu_shichang",
+    "text": "街面上没人敢议论国体了，可摊派下去的公债只收上来两成纸票。商界宁肯歇业，也不肯拿真金白银押新朝。",
+    "file": "audio/voice-v2/ch2_choice_a_1.mp3"
+  },
+  "ch2_choice_a_2": {
+    "key": "ch2_choice_a_2",
+    "speaker": "yuan_normal",
+    "text": "嘴是封住了，钱却藏进了洋人租界……开弓没有回头箭，只能先把皇位坐实再说！",
+    "file": "audio/voice-v2/ch2_choice_a_2.mp3"
+  },
+  "ch2_choice_b_0": {
+    "key": "ch2_choice_b_0",
+    "speaker": "narrator",
+    "text": "杨度等人在京师报端连发君宪救国长文，许诺“立宪限制皇权”。然而各省绅商私下反问：连《临时约法》说废就废，谁敢信皇帝自己写的宪法？",
+    "file": "audio/voice-v2/ch2_choice_b_0.mp3"
+  },
+  "ch2_choice_b_1": {
+    "key": "ch2_choice_b_1",
+    "speaker": "yang_du",
+    "text": "京城版面虽由我们占尽，可南方报纸反倒借着‘公开讨论’连篇累牍重提辛亥誓词，公债认购依旧寥寥无几。",
+    "file": "audio/voice-v2/ch2_choice_b_1.mp3"
+  },
+  "ch2_choice_b_2": {
+    "key": "ch2_choice_b_2",
+    "speaker": "yuan_normal",
+    "text": "嘴皮子终究吵不出军饷，也吵不来效忠。既然道理说不通，就用既成事实压服他们！",
+    "file": "audio/voice-v2/ch2_choice_b_2.mp3"
+  },
+  "ch3_accept_0": {
+    "key": "ch3_accept_0",
+    "speaker": "narrator",
+    "text": "1915年12月12日，袁世凯正式宣布接受帝位，定明年为“洪宪元年”。丹墀之下百官跪伏，筹备多时的皇冠终于落定。",
+    "file": "audio/voice-v2/ch3_accept_0.mp3"
+  },
+  "ch3_accept_1": {
+    "key": "ch3_accept_1",
+    "speaker": "yuan_keding",
+    "text": "臣等恭贺陛下正位九五！自今日起，民国党争一扫而空，天下重归一家一统！",
+    "file": "audio/voice-v2/ch3_accept_1.mp3"
+  },
+  "ch3_accept_2": {
+    "key": "ch3_accept_2",
+    "speaker": "yuan_robe",
+    "text": "穿上龙袍只是第一步。国库还空着，五国公使还没松口，南京的冯国璋和北京的段祺瑞更是一个都没来贺喜。",
+    "file": "audio/voice-v2/ch3_accept_2.mp3"
+  },
+  "ch3_accept_3": {
+    "key": "ch3_accept_3",
+    "speaker": "yang_du",
+    "text": "只要中央大位已定，观望的北洋旧部与各省督军权衡利弊，终究只能低头认这个新朝。",
+    "file": "audio/voice-v2/ch3_accept_3.mp3"
+  },
+  "ch3_accept_4": {
+    "key": "ch3_accept_4",
+    "speaker": "officials",
+    "text": "万岁！万岁！万万岁！",
+    "file": "audio/voice-v2/ch3_accept_4.mp3"
+  },
+  "ch3_accept_5": {
+    "key": "ch3_accept_5",
+    "speaker": "narrator",
+    "text": "礼炮齐鸣，洪宪龙旗升上宫城。然而大殿两侧的几名北洋实权将领始终僵立不跪——他们心里清楚，皇帝的江山，还得靠他们的兵去守。",
+    "file": "audio/voice-v2/ch3_accept_5.mp3"
+  },
+  "ch3_yunnan_0": {
+    "key": "ch3_yunnan_0",
+    "speaker": "narrator",
+    "text": "云南宣布独立 · 护国军起兵讨袁。蔡锷、唐继尧通电全国：袁氏背弃民国誓词，毁弃约法，帝制自为。滇省即日独立，组护国军北上讨贼，誓复共和！。1915年12月25日 · 云南都督府",
+    "file": "audio/voice-v2/ch3_yunnan_0.mp3"
+  },
+  "ch3_yunnan_1": {
+    "key": "ch3_yunnan_1",
+    "speaker": "cai_e",
+    "text": "辛亥流血换来的共和固然千疮百孔，但绝不容许倒退回一人一姓的皇权！帝制一日不除，护国军一日不退！",
+    "file": "audio/voice-v2/ch3_yunnan_1.mp3"
+  },
+  "ch3_yunnan_2": {
+    "key": "ch3_yunnan_2",
+    "speaker": "yuan_robe",
+    "text": "称帝才十三天，蔡锷就敢在昆明扯旗反我！传令段祺瑞立刻挂帅南征，把护国军掐死在云南！",
+    "file": "audio/voice-v2/ch3_yunnan_2.mp3"
+  },
+  "ch3_yunnan_3": {
+    "key": "ch3_yunnan_3",
+    "speaker": "duan_qirui",
+    "text": "臣旧疾复发，恐难胜任征南统帅。况且陆军部刚核算过：国库现银只够前线开拔六周，川南山地无路无粮，大军根本展不开。",
+    "file": "audio/voice-v2/ch3_yunnan_3.mp3"
+  },
+  "ch3_yunnan_4": {
+    "key": "ch3_yunnan_4",
+    "speaker": "yuan_robe",
+    "text": "你不是有病，你是嫌朕改了帝制，断了你段芝泉将来做大总统的念想！",
+    "file": "audio/voice-v2/ch3_yunnan_4.mp3"
+  },
+  "ch3_yunnan_5": {
+    "key": "ch3_yunnan_5",
+    "speaker": "feng_guozhang",
+    "text": "陛下明鉴。并非北洋旧部不念旧恩，只是底下官兵都在问：这一仗拼光了家底，打赢了是袁家的江山，打输了各师连防区都没了。",
+    "file": "audio/voice-v2/ch3_yunnan_5.mp3"
+  },
+  "ch3_yunnan_6": {
+    "key": "ch3_yunnan_6",
+    "speaker": "feng_guozhang",
+    "text": "更何况贵州、广西、广东的督军表面按兵不动，实则都在等——看北京拿不拿得出军饷，能不能一战压住昆明。",
+    "file": "audio/voice-v2/ch3_yunnan_6.mp3"
+  },
+  "ch3_yunnan_7": {
+    "key": "ch3_yunnan_7",
+    "speaker": "yuan_keding",
+    "text": "父亲！老将们推三阻四，我们自己调近畿北洋军打！或者立刻办登极大典、向洋人借大款，总有一条路能压垮云南！",
+    "file": "audio/voice-v2/ch3_yunnan_7.mp3"
+  },
+  "ch3_yunnan_8": {
+    "key": "ch3_yunnan_8",
+    "speaker": "yuan_robe",
+    "text": "想立万世皇基，手里的枪杆要讲价钱，外头的洋人要看筹码，南边的各省要看风向……事已至此，先从哪一头破局？",
+    "file": "audio/voice-v2/ch3_yunnan_8.mp3"
+  },
+  "ch3_yunnan_9": {
+    "key": "ch3_yunnan_9",
+    "speaker": "narrator",
+    "text": "云南起兵、北洋老将推诿，优先采取哪条破局之策？",
+    "file": "audio/voice-v2/ch3_yunnan_9.mp3"
+  },
+  "branch_a_1_0": {
+    "key": "branch_a_1_0",
+    "speaker": "duan_qirui",
+    "text": "先头部队虽已入川，但后续三个师停在汉口与保定不走。师长们回电只有一句话：不见三个月双饷，兵发不出营门。",
+    "file": "audio/voice-v2/branch_a_1_0.mp3"
+  },
+  "branch_a_1_1": {
+    "key": "branch_a_1_1",
+    "speaker": "yuan_keding",
+    "text": "临阵索饷形同兵谏！杀两个带头拖延的旅长，看谁还敢停在铁路上观望！",
+    "file": "audio/voice-v2/branch_a_1_1.mp3"
+  },
+  "branch_a_1_2": {
+    "key": "branch_a_1_2",
+    "speaker": "feng_guozhang",
+    "text": "杀军官容易，可前线手握真枪实弹。逼急了他们通电倒向护国军，长江防线一夜就会塌掉。",
+    "file": "audio/voice-v2/branch_a_1_2.mp3"
+  },
+  "branch_a_1_3": {
+    "key": "branch_a_1_3",
+    "speaker": "yuan_robe",
+    "text": "当初民国国会调不动一兵一卒，如今朕穿了龙袍，难道也指挥不动自己练出来的北洋军？必须逼他们立刻开拔！",
+    "file": "audio/voice-v2/branch_a_1_3.mp3"
+  },
+  "branch_a_1_4": {
+    "key": "branch_a_1_4",
+    "speaker": "narrator",
+    "text": "前线将领拥兵索饷、迟迟不前，用什么手段逼北洋军出战？",
+    "file": "audio/voice-v2/branch_a_1_4.mp3"
+  },
+  "branch_a_fb1_0": {
+    "key": "branch_a_fb1_0",
+    "speaker": "narrator",
+    "text": "一名借故滞留的旅长被就地正法，三支北洋师被迫登车入川。但各师暗中串联自保，约定绝不替朝廷打硬仗拼消耗。",
+    "file": "audio/voice-v2/branch_a_fb1_0.mp3"
+  },
+  "branch_a_fb1_1": {
+    "key": "branch_a_fb1_1",
+    "speaker": "feng_guozhang",
+    "text": "兵是开进四川了，可将领们人人自危。今日他们怕皇上的执法队，明日就会琢磨怎么先捆住北京的手脚。",
+    "file": "audio/voice-v2/branch_a_fb1_1.mp3"
+  },
+  "branch_a_fb2_0": {
+    "key": "branch_a_fb2_0",
+    "speaker": "narrator",
+    "text": "封爵悬赏令一下，前线各部争抢平坦大道，却把侧翼险地推给友军，虚报兵额冒领赏银之风席卷军营。",
+    "file": "audio/voice-v2/branch_a_fb2_0.mp3"
+  },
+  "branch_a_fb2_1": {
+    "key": "branch_a_fb2_1",
+    "speaker": "feng_guozhang",
+    "text": "银子砸下去，行军确实快了；可每个师长都把主力留在后头保存实力，谁也不肯真拿老本去啃蔡锷的硬骨头。",
+    "file": "audio/voice-v2/branch_a_fb2_1.mp3"
+  },
+  "branch_a_fb3_0": {
+    "key": "branch_a_fb3_0",
+    "speaker": "narrator",
+    "text": "各军获准就地筹饷后迅速开拔，沿途强征商税厘金，川鄂商民怨声载道，地方财权彻底脱离北京财政部掌控。",
+    "file": "audio/voice-v2/branch_a_fb3_0.mp3"
+  },
+  "branch_a_fb3_1": {
+    "key": "branch_a_fb3_1",
+    "speaker": "feng_guozhang",
+    "text": "陛下本想借称帝收回各省兵财两权，如今为了催兵南下，反倒亲手教会了各师长怎么割据一方、自收自支。",
+    "file": "audio/voice-v2/branch_a_fb3_1.mp3"
+  },
+  "branch_a_2_0": {
+    "key": "branch_a_2_0",
+    "speaker": "narrator",
+    "text": "一月底，北洋军凭重炮优势攻克泸州外围阵地。然而蔡锷率护国军退入川南崇山打起持久消耗战，北洋军死伤骤增、粮弹见底。",
+    "file": "audio/voice-v2/branch_a_2_0.mp3"
+  },
+  "branch_a_2_1": {
+    "key": "branch_a_2_1",
+    "speaker": "cai_e",
+    "text": "袁世凯以为攻下一两座城就能压服天下。他每多打一天，国库就多空一分，北洋将领就越看清这顶皇冠是个填不满的无底洞！",
+    "file": "audio/voice-v2/branch_a_2_1.mp3"
+  },
+  "branch_a_2_2": {
+    "key": "branch_a_2_2",
+    "speaker": "narrator",
+    "text": "黔桂接连异动 · 北洋五将军联名请停战。贵州宣布独立，广西拒绝供粮；前线北洋各师伤亡过半而后续军饷断绝，长江沿线五位北洋督军联名致电，要求停战议和、重议国体。。1916年2月18日 · 汉口前线行营",
+    "file": "audio/voice-v2/branch_a_2_2.mp3"
+  },
+  "branch_a_2_3": {
+    "key": "branch_a_2_3",
+    "speaker": "yuan_tired",
+    "text": "朕亲自坐镇汉口督战，他们竟敢联名发电阻兵！想靠枪杆立起皇朝，到头来最先拆台的竟是朕自己的北洋将领！",
+    "file": "audio/voice-v2/branch_a_2_3.mp3"
+  },
+  "branch_a_2_4": {
+    "key": "branch_a_2_4",
+    "speaker": "duan_qirui",
+    "text": "国库已空，各省督军都不愿再替洪宪流血。陛下若还想挽回危局，只剩最后一次决断。",
+    "file": "audio/voice-v2/branch_a_2_4.mp3"
+  },
+  "branch_a_2_5": {
+    "key": "branch_a_2_5",
+    "speaker": "narrator",
+    "text": "前线断饷、北洋各师联名拒战，最后一步如何抉择？",
+    "file": "audio/voice-v2/branch_a_2_5.mp3"
+  },
+  "branch_b_1_0": {
+    "key": "branch_b_1_0",
+    "speaker": "yuan_robe",
+    "text": "南方拿‘护国共和’当旗号，朕就要在京城摆出堂堂正正的‘君主立宪’新朝气象，把中间派和士绅商界全拉过来！",
+    "file": "audio/voice-v2/branch_b_1_0.mp3"
+  },
+  "branch_b_1_1": {
+    "key": "branch_b_1_1",
+    "speaker": "yang_du",
+    "text": "正该如此！只要元旦大典万民朝贺、再颁一道立宪诏书，天下人看见新朝既有皇权秩序、又有宪政规矩，蔡锷便师出无名。",
+    "file": "audio/voice-v2/branch_b_1_1.mp3"
+  },
+  "branch_b_1_2": {
+    "key": "branch_b_1_2",
+    "speaker": "xu_shichang",
+    "text": "可实际筹办起来处处掣肘：各国公使推脱不肯出席，京师自愿报名参拜的商民不足两万，各省督军更是只发贺电、不解分文皇室经费。",
+    "file": "audio/voice-v2/branch_b_1_2.mp3"
+  },
+  "branch_b_1_3": {
+    "key": "branch_b_1_3",
+    "speaker": "yuan_keding",
+    "text": "人不够就调军警、学生和商号伙计补齐十万！外国记者的摄影机已经架在正阳门外，场面绝不能冷清！",
+    "file": "audio/voice-v2/branch_b_1_3.mp3"
+  },
+  "branch_b_1_4": {
+    "key": "branch_b_1_4",
+    "speaker": "yuan_robe",
+    "text": "光有跪拜的场面还不够，得给天下各省开出一张能让他们闭嘴的价码。",
+    "file": "audio/voice-v2/branch_b_1_4.mp3"
+  },
+  "branch_b_1_5": {
+    "key": "branch_b_1_5",
+    "speaker": "narrator",
+    "text": "为瓦解护国军号召，开国诏书向全国开出什么政治承诺？",
+    "file": "audio/voice-v2/branch_b_1_5.mp3"
+  },
+  "branch_b_fb1_0": {
+    "key": "branch_b_fb1_0",
+    "speaker": "liang_qichao",
+    "text": "亲手撕毁《临时约法》之人，今日披上龙袍又许诺三年立宪——天下岂有自己立宪限制自己专制之皇帝？",
+    "file": "audio/voice-v2/branch_b_fb1_0.mp3"
+  },
+  "branch_b_fb1_1": {
+    "key": "branch_b_fb1_1",
+    "speaker": "xu_shichang",
+    "text": "诏书发往各省，立宪派士绅无一人响应入京，上海银行界依旧拒收洪宪公债。",
+    "file": "audio/voice-v2/branch_b_fb1_1.mp3"
+  },
+  "branch_b_fb2_0": {
+    "key": "branch_b_fb2_0",
+    "speaker": "narrator",
+    "text": "大赦令放出普通囚犯，军警却在京津大肆搜捕议论国体的师生与报人，连温和士绅也开始闭门谢客。",
+    "file": "audio/voice-v2/branch_b_fb2_0.mp3"
+  },
+  "branch_b_fb2_1": {
+    "key": "branch_b_fb2_1",
+    "speaker": "xu_shichang",
+    "text": "减税只是空文，地方军饷摊派却翻了一倍。百姓没记住皇恩，只记住了洪宪元年比民国还要苛重。",
+    "file": "audio/voice-v2/branch_b_fb2_1.mp3"
+  },
+  "branch_b_fb3_0": {
+    "key": "branch_b_fb3_0",
+    "speaker": "narrator",
+    "text": "各省督军欣然收下侯伯爵位与自治特权，随即将本省税款悉数扣留，对出兵讨伐云南之事却依旧一兵不发。",
+    "file": "audio/voice-v2/branch_b_fb3_0.mp3"
+  },
+  "branch_b_fb3_1": {
+    "key": "branch_b_fb3_1",
+    "speaker": "xu_shichang",
+    "text": "他们收了皇上的爵位，却发现只要云南还在反抗，各省就能拿‘保境安民’向北京要更多的权。",
+    "file": "audio/voice-v2/branch_b_fb3_1.mp3"
+  },
+  "branch_b_2_0": {
+    "key": "branch_b_2_0",
+    "speaker": "narrator",
+    "text": "北京街头挂满洪宪龙旗，军警驱赶商号与学生排练万民朝贺；然而上海商界仍坚持书写“民国五年”，洪宪纸币在市面一再折价。",
+    "file": "audio/voice-v2/branch_b_2_0.mp3"
+  },
+  "branch_b_2_1": {
+    "key": "branch_b_2_1",
+    "speaker": "yuan_tired",
+    "text": "朕本想靠皇权与立宪名分把一盘散沙捏成铁板，可公文改了洪宪，银元、商号、督军却没有一个听指挥！",
+    "file": "audio/voice-v2/branch_b_2_1.mp3"
+  },
+  "branch_b_2_2": {
+    "key": "branch_b_2_2",
+    "speaker": "xu_shichang",
+    "text": "贵州、广西已在联络独立，北洋将领也在看明日朝贺的笑话。陛下，这场大典办还是不办，到了摊牌的时候了。",
+    "file": "audio/voice-v2/branch_b_2_2.mp3"
+  },
+  "branch_b_2_3": {
+    "key": "branch_b_2_3",
+    "speaker": "narrator",
+    "text": "各省抵制洪宪纪年、西南连省异动，明日如何收场？",
+    "file": "audio/voice-v2/branch_b_2_3.mp3"
+  },
+  "branch_c_1_0": {
+    "key": "branch_c_1_0",
+    "speaker": "yuan_robe",
+    "text": "民国四年党争不断，条约与外债屡受拖延。如今朕建立洪宪新朝、大权统一，正是各国银行团最需要的稳定政府。",
+    "file": "audio/voice-v2/branch_c_1_0.mp3"
+  },
+  "branch_c_1_1": {
+    "key": "branch_c_1_1",
+    "speaker": "paul_reinsch",
+    "text": "各国公使看重的确是稳定。但云南已经起兵，北洋将领态度暧昧——在形势明朗之前，承认中华帝国是一笔高风险买卖。",
+    "file": "audio/voice-v2/branch_c_1_1.mp3"
+  },
+  "branch_c_1_2": {
+    "key": "branch_c_1_2",
+    "speaker": "yuan_robe",
+    "text": "只要五国银行团立刻放款两千万银元并承认新朝，北洋各师见军饷充足、洋人背书，三个月内朕就能平定西南！",
+    "file": "audio/voice-v2/branch_c_1_2.mp3"
+  },
+  "branch_c_1_3": {
+    "key": "branch_c_1_3",
+    "speaker": "paul_reinsch",
+    "text": "高风险需要高抵押。旧海关与盐税早已押满，贵国还能拿出什么新筹码，让外国银行愿意替这顶皇冠买单？",
+    "file": "audio/voice-v2/branch_c_1_3.mp3"
+  },
+  "branch_c_1_4": {
+    "key": "branch_c_1_4",
+    "speaker": "narrator",
+    "text": "国库现银枯竭预警。各省协饷断绝，国库现银仅足支应前线四旬。若无外债立即注入，北洋前线各师随时可能停饷哗变。。1916年1月 · 北京财政部",
+    "file": "audio/voice-v2/branch_c_1_4.mp3"
+  },
+  "branch_c_1_5": {
+    "key": "branch_c_1_5",
+    "speaker": "narrator",
+    "text": "国库见底、列强趁火打劫，拿什么条件换取紧急贷款与承认？",
+    "file": "audio/voice-v2/branch_c_1_5.mp3"
+  },
+  "branch_c_fb1_0": {
+    "key": "branch_c_fb1_0",
+    "speaker": "narrator",
+    "text": "首批应急垫款到账，外国稽核员随即进驻财政署卡死每笔支出，连京官俸禄都须经洋人签字核准。",
+    "file": "audio/voice-v2/branch_c_fb1_0.mp3"
+  },
+  "branch_c_fb1_1": {
+    "key": "branch_c_fb1_1",
+    "speaker": "paul_reinsch",
+    "text": "这笔钱只够贵军撑过初春。若三个月内打不下云南，银行团随时会冻结余款。",
+    "file": "audio/voice-v2/branch_c_fb1_1.mp3"
+  },
+  "branch_c_fb2_0": {
+    "key": "branch_c_fb2_0",
+    "speaker": "narrator",
+    "text": "多条干线铁路与矿山优先权被写入秘密备忘录以换取军饷垫款，消息却很快从使馆译员口中走漏。",
+    "file": "audio/voice-v2/branch_c_fb2_0.mp3"
+  },
+  "branch_c_fb2_1": {
+    "key": "branch_c_fb2_1",
+    "speaker": "xu_shichang",
+    "text": "当年清廷就是因川汉路权激起保路风潮而亡；如今为保洪宪再押路矿，无异于抱薪救火。",
+    "file": "audio/voice-v2/branch_c_fb2_1.mp3"
+  },
+  "branch_c_fb3_0": {
+    "key": "branch_c_fb3_0",
+    "speaker": "narrator",
+    "text": "列强公使团随即联合施压，直接扣留关税盐税余款抵充旧债，并向北京发出劝告暂缓帝制的正式照会。",
+    "file": "audio/voice-v2/branch_c_fb3_0.mp3"
+  },
+  "branch_c_fb3_1": {
+    "key": "branch_c_fb3_1",
+    "speaker": "paul_reinsch",
+    "text": "没有足够担保，没有任何一国政府会替一个连国内督军都压不住的新皇朝冒险。",
+    "file": "audio/voice-v2/branch_c_fb3_1.mp3"
+  },
+  "branch_c_2_0": {
+    "key": "branch_c_2_0",
+    "speaker": "narrator",
+    "text": "洪宪朝廷秘密借款押权备忘录曝光。北京在东交民巷洽谈紧急军费借款的密件见报，全国商会、学界与各省督军哗然，“反帝制、保主权”口号席卷南北。。1916年1月26日 · 上海公共租界",
+    "file": "audio/voice-v2/branch_c_2_0.mp3"
+  },
+  "branch_c_2_1": {
+    "key": "branch_c_2_1",
+    "speaker": "liang_qichao",
+    "text": "昔日托言强国定乱而欲称帝，今日竟为保一顶皇冠而私押国脉！国体之争，至此已成亡国主权之争！",
+    "file": "audio/voice-v2/branch_c_2_1.mp3"
+  },
+  "branch_c_2_2": {
+    "key": "branch_c_2_2",
+    "speaker": "paul_reinsch",
+    "text": "国内风潮太盛，银行团要求追加长期租借地担保才肯拨付尾款；否则各国将转而保持中立。",
+    "file": "audio/voice-v2/branch_c_2_2.mp3"
+  },
+  "branch_c_2_3": {
+    "key": "branch_c_2_3",
+    "speaker": "yuan_tired",
+    "text": "不签，前线明日断饷；签了，天下人骂朕卖国求荣！在这半殖民地的棋盘上，连当皇帝都要看洋人账房的脸色！",
+    "file": "audio/voice-v2/branch_c_2_3.mp3"
+  },
+  "branch_c_2_4": {
+    "key": "branch_c_2_4",
+    "speaker": "narrator",
+    "text": "密约曝光、列强追加苛刻条件，最后关头如何决断？",
+    "file": "audio/voice-v2/branch_c_2_4.mp3"
+  },
+  "ending_1_0": {
+    "key": "ending_1_0",
+    "speaker": "narrator",
+    "text": "总攻严令发往前线，换来的却不是捷报，而是一封接一封按兵不动的通电。",
+    "file": "audio/voice-v2/ending_1_0.mp3"
+  },
+  "ending_1_1": {
+    "key": "ending_1_1",
+    "speaker": "duan_qirui",
+    "text": "前线第三师、第七师自行与护国军停火休整；调往南下的禁卫军军列，刚刚在保定被扣下了。",
+    "file": "audio/voice-v2/ending_1_1.mp3"
+  },
+  "ending_1_2": {
+    "key": "ending_1_2",
+    "speaker": "yuan_tired",
+    "text": "反了！全反了！北洋六镇是朕一手练出来的兵，没有朕哪有他们的今天！",
+    "file": "audio/voice-v2/ending_1_2.mp3"
+  },
+  "ending_1_3": {
+    "key": "ending_1_3",
+    "speaker": "feng_guozhang",
+    "text": "正因为北洋是大家伙儿的本钱，各省弟兄才不能陪着洪宪一块儿赔光。南京与长江五督军已联名通电，请陛下即日取消帝制。",
+    "file": "audio/voice-v2/ending_1_3.mp3"
+  },
+  "ending_1_4": {
+    "key": "ending_1_4",
+    "speaker": "yuan_tired",
+    "text": "朕没有输给蔡锷的几千滇军……朕是输给了自己手底下这帮只认地盘、不认皇位的北洋军阀！",
+    "file": "audio/voice-v2/ending_1_4.mp3"
+  },
+  "ending_1_5": {
+    "key": "ending_1_5",
+    "speaker": "narrator",
+    "text": "行营辕门外，士兵默默扯下洪宪龙旗。依靠旧军阀武力强推帝制的迷梦，在枪杆的倒戈中彻底崩塌。",
+    "file": "audio/voice-v2/ending_1_5.mp3"
+  },
+  "ending_1_6": {
+    "key": "ending_1_6",
+    "speaker": "narrator",
+    "text": "铁铸的皇冠沉入滚滚江水，无人打捞。",
+    "file": "audio/voice-v2/ending_1_6.mp3"
+  },
+  "ending_1_7": {
+    "key": "ending_1_7",
+    "speaker": "narrator",
+    "text": "铁皇冠沉没。你想靠枪杆铸就万世皇权，却发现军阀的枪杆只认利益，从不效忠一家一姓的皇冠。",
+    "file": "audio/voice-v2/ending_1_7.mp3"
+  },
+  "ending_2_0": {
+    "key": "ending_2_0",
+    "speaker": "narrator",
+    "text": "登极朝贺与立宪诏书按期颁布了，正阳门前凑齐了十万跪拜队列，可紧接着便是全国性的摊牌抵制。",
+    "file": "audio/voice-v2/ending_2_0.mp3"
+  },
+  "ending_2_1": {
+    "key": "ending_2_1",
+    "speaker": "narrator",
+    "text": "朝贺铜元凭条曝光 · 各省废除洪宪纪年。外媒刊出军警发放铜元雇人跪拜的凭条与照片；津沪银行一律拒收洪宪公文，粤、桂、黔、浙连省通电脱离北京。。1916年3月17日",
+    "file": "audio/voice-v2/ending_2_1.mp3"
+  },
+  "ending_2_2": {
+    "key": "ending_2_2",
+    "speaker": "liang_qichao",
+    "text": "辛亥之后，皇权天授之神话既破，任凭多少票册、宪草与彩牌楼，也糊不出一个真皇帝！",
+    "file": "audio/voice-v2/ending_2_2.mp3"
+  },
+  "ending_2_3": {
+    "key": "ending_2_3",
+    "speaker": "yang_du",
+    "text": "投票、劝进、立宪诏书……明明每一道程序都办得滴水不漏……",
+    "file": "audio/voice-v2/ending_2_3.mp3"
+  },
+  "ending_2_4": {
+    "key": "ending_2_4",
+    "speaker": "yuan_tired",
+    "text": "程序越整齐，越让人看清全是假的！朕能下令印洪宪年号、挂洪宪龙旗，却变不出一两军饷，更命令不了天下人真信！",
+    "file": "audio/voice-v2/ending_2_4.mp3"
+  },
+  "ending_2_5": {
+    "key": "ending_2_5",
+    "speaker": "narrator",
+    "text": "袁世凯下令将成箱的“万民请愿册”与朝贺胶片付之一炬，纸糊的天命在火光中化为灰烬。",
+    "file": "audio/voice-v2/ending_2_5.mp3"
+  },
+  "ending_2_6": {
+    "key": "ending_2_6",
+    "speaker": "narrator",
+    "text": "纸做的天命。你试图用君主立宪与操控投票给皇权披上合法外衣，却在觉醒的时代潮流面前输得精光。",
+    "file": "audio/voice-v2/ending_2_6.mp3"
+  },
+  "ending_3_0": {
+    "key": "ending_3_0",
+    "speaker": "narrator",
+    "text": "苛刻的抵押协议签字画押后，第一份外国承认照会终于送进北京。然而不到二十四小时，国内八省以“反帝保国”同时宣布独立。",
+    "file": "audio/voice-v2/ending_3_0.mp3"
+  },
+  "ending_3_1": {
+    "key": "ending_3_1",
+    "speaker": "paul_reinsch",
+    "text": "很遗憾，鉴于北京政府已失去对南方与长江口岸的实际控制，银行团决定即刻冻结剩余全部贷款。",
+    "file": "audio/voice-v2/ending_3_1.mp3"
+  },
+  "ending_3_2": {
+    "key": "ending_3_2",
+    "speaker": "yuan_tired",
+    "text": "字据墨迹未干！朕把盐税和路矿都押给了你们，你们现在说停就停？！",
+    "file": "audio/voice-v2/ending_3_2.mp3"
+  },
+  "ending_3_3": {
+    "key": "ending_3_3",
+    "speaker": "paul_reinsch",
+    "text": "外交承认买的是秩序，不是替您打内战。现在各国公使已经在和南京、昆明的实力派接触，商讨由新政府承接这笔旧债了。",
+    "file": "audio/voice-v2/ending_3_3.mp3"
+  },
+  "ending_3_4": {
+    "key": "ending_3_4",
+    "speaker": "xu_shichang",
+    "text": "对内丢尽了人心，对外也没买来靠山。列强要的从来不是哪位皇帝，而是一个能替他们收债的账房。",
+    "file": "audio/voice-v2/ending_3_4.mp3"
+  },
+  "ending_3_5": {
+    "key": "ending_3_5",
+    "speaker": "yuan_tired",
+    "text": "拿国脉去换洋人的银元保皇位……结果皇位没保住，账单却留在了中国头上！",
+    "file": "audio/voice-v2/ending_3_5.mp3"
+  },
+  "ending_3_6": {
+    "key": "ending_3_6",
+    "speaker": "narrator",
+    "text": "金皇冠的账单。你指望靠列强外债与承认续命，却只换来主权沦丧、众叛亲离，连洋人也随时将你抛弃。",
+    "file": "audio/voice-v2/ending_3_6.mp3"
+  },
+  "ending_4_0": {
+    "key": "ending_4_0",
+    "speaker": "narrator",
+    "text": "袁世凯脱下龙袍、换回大总统常服，正式颁令撤销洪宪帝制，宣布恢复“中华民国”年号、重开国会并发还《临时约法》。",
+    "file": "audio/voice-v2/ending_4_0.mp3"
+  },
+  "ending_4_1": {
+    "key": "ending_4_1",
+    "speaker": "yuan_normal",
+    "text": "皇冠朕摘了，《临时约法》和责任内阁也还给他们了。既然天下人都要共和，现在总该罢兵听命了吧？",
+    "file": "audio/voice-v2/ending_4_1.mp3"
+  },
+  "ending_4_2": {
+    "key": "ending_4_2",
+    "speaker": "duan_qirui",
+    "text": "帝制虽除，兵不能散。国务院与陆军部须由我全权组阁，北洋各师现有防区与军费一概不得更动，否则前线将士绝不答应。",
+    "file": "audio/voice-v2/ending_4_2.mp3"
+  },
+  "ending_4_3": {
+    "key": "ending_4_3",
+    "speaker": "feng_guozhang",
+    "text": "长江各省督军也有言在先：苏、赣、鄂赋税今后留归本省养兵，北京国会发出的政令，须经各省督军联署方可执行。",
+    "file": "audio/voice-v2/ending_4_3.mp3"
+  },
+  "ending_4_4": {
+    "key": "ending_4_4",
+    "speaker": "cai_e",
+    "text": "我们流血拼掉了洪宪皇冠，可南北各省的督军们，已经在打着‘共和自治’的旗号瓜分地盘了……",
+    "file": "audio/voice-v2/ending_4_4.mp3"
+  },
+  "ending_4_5": {
+    "key": "ending_4_5",
+    "speaker": "xu_shichang",
+    "text": "您看这张地图：直系、皖系、奉系、滇系、桂系……国会成了军阀买票争权的戏台，约法成了谁枪多谁说了算的废纸。",
+    "file": "audio/voice-v2/ending_4_5.mp3"
+  },
+  "ending_4_6": {
+    "key": "ending_4_6",
+    "speaker": "yuan_normal",
+    "text": "当皇帝，压不住这帮骄兵悍将；退回共和，也不过是把一个人的朝廷，拆成了十几路督军的私产！",
+    "file": "audio/voice-v2/ending_4_6.mp3"
+  },
+  "ending_4_7": {
+    "key": "ending_4_7",
+    "speaker": "narrator",
+    "text": "不久袁世凯在绝望中病逝。北京街头五色旗虽在，沙袋、铁丝网与各系军旗却将民国割得支离破碎——帝制死了，资产阶级共和国方案同样在军阀混战中归于破产。",
+    "file": "audio/voice-v2/ending_4_7.mp3"
+  },
+  "ending_4_8": {
+    "key": "ending_4_8",
+    "speaker": "narrator",
+    "text": "五色旗下的割据。你退回了共和与约法，却只换来军阀混战的空壳民国——旧的社会与军政根基未变，换回共和招牌依然救不了中国。",
+    "file": "audio/voice-v2/ending_4_8.mp3"
+  }
+}

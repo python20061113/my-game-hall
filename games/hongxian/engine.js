@@ -9,6 +9,7 @@ const state = {
   leftChar: null,
   rightChar: null,
   soundEnabled: true,
+  voiceEnabled: true,
   largeFont: false,
   mode: "prologue", // prologue | title | story | choice | ending | summary | curtain
   summaryIndex: 0,
@@ -39,6 +40,7 @@ const el = {
   metaDate: document.getElementById("meta-date"),
   metaTag: document.getElementById("meta-tag"),
   soundBtn: document.getElementById("sound-btn"),
+  voiceBtn: document.getElementById("voice-btn"),
   fontBtn: document.getElementById("font-btn"),
   restartBtn: document.getElementById("restart-btn"),
   fullscreenBtn: document.getElementById("fullscreen-btn"),
@@ -110,6 +112,50 @@ function updateViewportScale() {
 
 window.addEventListener("resize", updateViewportScale);
 window.addEventListener("orientationchange", updateViewportScale);
+
+// 每个剧情步骤使用单独录音；跳转、返回标题和关闭语音时立即停止。
+let currentVoice = null;
+let voiceUnlocked = false;
+let pendingVoice = null;
+function stopVoice() {
+  pendingVoice = null;
+  if (currentVoice) {
+    currentVoice.pause();
+    currentVoice.currentTime = 0;
+    currentVoice = null;
+  }
+}
+function playStepVoice() {
+  stopVoice();
+  if (!state.voiceEnabled) return;
+  const entry = window.HONGXIAN_VOICES_V2?.[`${state.nodeId}_${state.stepIndex}`];
+  if (!entry) return;
+  pendingVoice = entry;
+  if (!voiceUnlocked) return;
+  const audio = new Audio(entry.file);
+  currentVoice = audio;
+  audio.onended = () => {
+    if (currentVoice === audio) currentVoice = null;
+  };
+  audio.play().then(() => {
+    if (currentVoice === audio) pendingVoice = null;
+  }).catch(() => {
+    if (currentVoice === audio) {
+      currentVoice = null;
+      pendingVoice = entry;
+    }
+  });
+}
+function unlockVoice() {
+  voiceUnlocked = true;
+  if (pendingVoice && !currentVoice) playStepVoice();
+}
+document.addEventListener("pointerdown", unlockVoice, { capture: true });
+document.addEventListener("keydown", unlockVoice, { capture: true });
+window.addEventListener("pagehide", stopVoice);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) stopVoice();
+});
 
 // ================= 简易历史音效合成 (WebAudio) =================
 let audioCtx = null;
@@ -210,6 +256,7 @@ function loadProgress() {
 
 // ================= 界面状态清理与渲染 =================
 function hideAllOverlays() {
+  stopVoice();
   el.dialogueBox.classList.add("hidden");
   el.narrationZone.classList.add("hidden");
   el.documentOverlay.classList.add("hidden");
@@ -409,6 +456,7 @@ function renderStep() {
     return;
   }
 
+  playStepVoice();
   saveProgress();
 }
 
@@ -658,6 +706,14 @@ el.fontBtn.addEventListener("click", () => {
 el.soundBtn.addEventListener("click", () => {
   state.soundEnabled = !state.soundEnabled;
   el.soundBtn.textContent = state.soundEnabled ? "音效：开" : "音效：关";
+});
+
+el.voiceBtn.addEventListener("click", () => {
+  state.voiceEnabled = !state.voiceEnabled;
+  el.voiceBtn.textContent = state.voiceEnabled ? "语音：开" : "语音：关";
+  el.voiceBtn.setAttribute("aria-pressed", String(state.voiceEnabled));
+  if (state.voiceEnabled && ["story", "prologue", "choice", "ending"].includes(state.mode)) playStepVoice();
+  else stopVoice();
 });
 
 el.fullscreenBtn.addEventListener("click", () => {
